@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:000000,55:1E0B3A,100:6D28D9&text=SYED%20JUNAID%20K&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=ARACHNO-SAPIEN&descAlignY=57&descSize=16&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=720&lines=Information+Science+%26+Engineering+%40+DSATM;Desktop+apps+%7C+AI+tooling+%7C+Full-stack;Building+A.I.D.P+and+Job+Copilot;Business+ops+%40+Vulcan+Racing" alt="Typing intro" />
+<img src="./glitch-intro.svg" width="720" alt="Information Science & Engineering @ DSATM · Desktop apps | AI tooling | Full-stack · Building A.I.D.P and Job Copilot · Business ops @ Vulcan Racing" />
 
 <br/>
 
