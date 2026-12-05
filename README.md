@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:000000,55:1E0B3A,100:6D28D9&text=SYED%20JUNAID%20K&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=ARACHNO-SAPIEN&descAlignY=57&descSize=16&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:000000,55:1E0B3A,100:6D28D9&text=SYED%20JUNAID%20Khalander&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=ARACHNO-SAPIEN&descAlignY=57&descSize=16&animation=fadeIn" />
 
-<img src="./glitch-intro.svg" width="720" alt="Information Science & Engineering @ DSATM · Desktop apps | AI tooling | Full-stack · Building A.I.D.P and Job Copilot · Business ops @ Vulcan Racing" />
+<img src="./glitch-intro.svg" width="720" alt="Information Science & Engineering @ DSATM · Desktop apps | AI tooling | Full-stack · Building A.I.D.P and Job Copilot · Business Ops @ Vulcan Racing" />
 
 <br/>
 
@@ -21,8 +21,7 @@
 NAME        Syed Junaid Khalander
 STUDYING    B.E. Information Science & Engineering, DSATM, Bengaluru
 BUILDING    A.I.D.P (desktop AI workspace)  ·  Job Copilot (Chrome extension)
-TEAM        Vulcan Racing, Formula Student  ·  head of business operations
-NEXT        Formula Bharat 2027
+TEAM        Vulcan Racing, Formula Student  ·  Core Member
 ```
 
 Most of what I build sits where AI models meet tools people already use: a desktop app for coding with cloud and local models, a browser extension that checks job applications against your resume, a ledger that reads receipts for you. I do a lot of hackathons too, which is where the satellite terrain, ocean data and skill-verification projects below came from.
